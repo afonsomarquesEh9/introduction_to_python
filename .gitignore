@@ -15,5 +15,5 @@ env/
 .DS_Store
 Thumbs.db
 
-# Variáveis de ambiente
+# Variables de ambiente
 .env
